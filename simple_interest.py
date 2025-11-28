@@ -7,7 +7,7 @@ def calculate_simple_interest(principal, rate, time):
     """Calculate simple interest given principal, rate, and time."""
     return (principal * rate * time) / 100
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     print("=== Simple Interest Calculator ===")
     try:
         if len(sys.argv) == 4:
